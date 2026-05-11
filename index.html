@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Evaluación de Desempeño - TechSolutions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Evaluación de Desempeño Laboral</h1>
+        <form id="formulario-evaluacion">
+            <label>Nombre del Colaborador:</label>
+            <input type="text" id="nombre" placeholder="Ej: Juan Pérez">
+
+            <label>Cargo:</label>
+            <input type="text" id="cargo" placeholder="Ej: Desarrollador">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Criterio</th>
+                        <th>Puntaje (1-10)</th>
+                        <th>Peso (%)</th>
+                    </tr>
+                </thead>
+                <tbody id="tabla-criterios">
+                    <tr>
+                        <td><input type="text" value="Puntualidad" readonly></td>
+                        <td><input type="number" class="puntaje" min="1" max="10"></td>
+                        <td><input type="number" class="peso" min="0" max="100"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="text" value="Trabajo en equipo" readonly></td>
+                        <td><input type="number" class="puntaje" min="1" max="10"></td>
+                        <td><input type="number" class="peso" min="0" max="100"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="text" value="Responsabilidad" readonly></td>
+                        <td><input type="number" class="puntaje" min="1" max="10"></td>
+                        <td><input type="number" class="peso" min="0" max="100"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="text" value="Calidad de trabajo" readonly></td>
+                        <td><input type="number" class="puntaje" min="1" max="10"></td>
+                        <td><input type="number" class="peso" min="0" max="100"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="text" value="Liderazgo" readonly></td>
+                        <td><input type="number" class="puntaje" min="1" max="10"></td>
+                        <td><input type="number" class="peso" min="0" max="100"></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div id="resumen-pesos">Suma actual de pesos: 0%</div>
+            
+            <button type="submit" id="btn-calcular">Calcular Nota Final</button>
+        </form>
+
+        <div id="contenedor-errores">
+            <ul id="lista-errores"></ul>
+        </div>
+
+        <div id="area-resultados" style="display: none;">
+            <h2 id="nota-final"></h2>
+            <p id="categoria-desempeno"></p>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
